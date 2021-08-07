@@ -1,5 +1,5 @@
 ## Getting started
-There are different options to run grimoirelab-gitee, considerring that our first coming users would be developers(_just a guess_...), so let's start with [Source code and docker-compose](#Source-code-and-docker-compose). 
+There are different options to run grimoirelab-gitee, considerring that our first coming users would be developers(_just a guess_...), so let's start with [Source code and docker-compose](#run-with-source-code-and-docker-compose). 
 
 Some hints would be highlighted here to reduce expected/possible troubles during the installations(_because I met them before :)_), but some steps might be missied in the first few versions. When you met problems, just pop up issues and we will help you. 
   
