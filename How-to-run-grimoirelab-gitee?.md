@@ -3,7 +3,7 @@ There are different options to run grimoirelab-gitee, considerring that our firs
 
 Some hints would be highlighted here to reduce expected/possible troubles during the installations(_because I met them before :)_), but some steps might be missied in the first few versions. When you met problems, just pop up issues and we will help you. 
   
-## Source code and docker-compose
+## Run with source code and docker-compose
 _(verified by ubuntu18.04, with root user)_
 
 * [1. Set enough virtual memory to secure ElasiticSearch up](#1-set-enough-virtual-memory-to-secure-elasiticsearch-upreference)
