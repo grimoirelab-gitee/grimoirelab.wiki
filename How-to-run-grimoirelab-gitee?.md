@@ -6,6 +6,8 @@ Some hints would be highlighted here to reduce expected/possible troubles during
 ## Source code and docker-compose
 _(verified by ubuntu18.04, with root user)_
 
+[1. Set enough virtual memory to secure ElasiticSearch up](#Set-enough-virtual-memory-to-secure-ElasiticSearch-up)
+
 By this option, ElasticSearch, Kibiter and MariaDB would be installed by docker-compose as the infrastructure. For the rest of the other grimoirelab related modules, they would be installed using the source code with help of `build_grimoirelab`.
 
 ### 1. Set enough virtual memory to secure ElasiticSearch up([reference](https://github.com/chaoss/grimoirelab-sirmordred/blob/master/Getting-Started.md#low-virtual-memory-)):
