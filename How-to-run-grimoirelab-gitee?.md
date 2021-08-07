@@ -6,7 +6,11 @@ Some hints would be highlighted here to reduce expected/possible troubles during
 ## Source code and docker-compose
 _(verified by ubuntu18.04, with root user)_
 
-[1. Set enough virtual memory to secure ElasiticSearch up](#Set-enough-virtual-memory-to-secure-ElasiticSearch-up)
+* [1. Set enough virtual memory to secure ElasiticSearch up](#1-set-enough-virtual-memory-to-secure-elasiticsearch-upreference)
+* [2. Run docker-compose](#2-run-docker-composereference)
+* [3. Build source code](#3-build-source-codereference)
+* [4. Install Gitee modules](#4-Install-Gitee-modules)
+* [5. Run Grimoirelab](#5-Run-Grimoirelab)
 
 By this option, ElasticSearch, Kibiter and MariaDB would be installed by docker-compose as the infrastructure. For the rest of the other grimoirelab related modules, they would be installed using the source code with help of `build_grimoirelab`.
 
@@ -105,7 +109,7 @@ You could check if perceval-gitee was intalled seccessfully by `pip3 list`:
 grimoirelab-panels  0.0.60    /root/repos_grimoirelab/sigils
 ```
 
-### Run Grimoirelab
+### 5. Run Grimoirelab
 _Tips: you need to configure your projects file and setup-gitee.cfg file before running it._ 
 ```
 $ cd /root/repos/grimoirelab/default-grimoirelab-settings/
