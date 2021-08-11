@@ -24,7 +24,7 @@ By this option, ElasticSearch, Kibiter and MariaDB would be installed by docker-
 If you haven't installed docker-compose, it is time to do it before next step(https://docs.docker.com/compose/install/)  
 
 ```
-$ cd /root/repos/
+$ cd /root
 $ git clone https://github.com/grimoirelab-gitee/grimoirelab.git
 $ cd grimoirelab/docker-compose
 $ docker-compose -f docker-compose-infra-gitee.yml up -d
@@ -42,7 +42,7 @@ $ mysql -u root -proot -e 'SHOW DATABASES;'
 ### 3. Build source code([reference](https://github.com/chaoss/grimoirelab/tree/master/utils))
 **Build all modules by the latest release of GrimoireLab:**
 ```
-$ cd ~/grimoirelab/utils
+$ cd ~/repos/grimoirelab/utils
 $ ./build_grimoirelab -l debug --logfile /root/tmp/log --build --install --check \
   --relfile ../releases/latest --reposdir /root/repos \
  --install_venv /root/ivenv
@@ -73,7 +73,7 @@ perceval-gitee      0.1.0     /root/repos/grimoirelab-perceval-gitee
 _(to support backend plugin solution, you can find related discussion [here](https://github.com/chaoss/grimoirelab-elk/issues/835))_
 ```
 $ pip3 uninstall grimoire-elk
-$ cd grimoireelk
+$ cd grimoire-elk
 $ rm -rf grimoireelk
 $ git clone https://github.com/grimoirelab-gitee/grimoirelab-elk.git
 $ cd grimoireelk
@@ -112,6 +112,6 @@ grimoirelab-panels  0.0.60    /root/repos_grimoirelab/sigils
 ### 5. Run Grimoirelab
 _Tips: you need to configure your projects file and setup-gitee.cfg file before running it._ 
 ```
-$ cd /root/repos/grimoirelab/default-grimoirelab-settings/
+$ cd /root/grimoirelab/default-grimoirelab-settings/
 $ sirmordred -c setup-gitee.cfg
 ```
