@@ -55,8 +55,29 @@ cluster.initial_master_nodes: ["host_1","host_2","host_3"]
 cd config
 sudo chmod 400 *.pem
 ```
-### Run OpenSearch
+### 7.Run OpenSearch
 ```
 ./bin/opensearch -d
 ```
-8
+### 8.Perform the same steps on other servers, and check the cluster status as following:
+```
+https://<host>/_cluster/health?pretty
+{
+  "cluster_name" : "my-application",
+  "status" : "green",
+  "timed_out" : false,
+  "number_of_nodes" : 3,
+  "number_of_data_nodes" : 3,
+  "discovered_master" : true,
+  "active_primary_shards" : 12,
+  "active_shards" : 25,
+  "relocating_shards" : 0,
+  "initializing_shards" : 0,
+  "unassigned_shards" : 0,
+  "delayed_unassigned_shards" : 0,
+  "number_of_pending_tasks" : 0,
+  "number_of_in_flight_fetch" : 0,
+  "task_max_waiting_in_queue_millis" : 0,
+  "active_shards_percent_as_number" : 100.0
+}
+```
