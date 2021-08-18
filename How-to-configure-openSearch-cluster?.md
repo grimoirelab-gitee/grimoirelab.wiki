@@ -34,18 +34,29 @@ run the following command to reload the new sysctl configuration:
 ```
 sudo sysctl -p
 ```
-### 4.edit opensearch  configuration file and ensure the following are set:
+### 4.Edit opensearch  configuration file and ensure the following are set:
 ```
+cd config/
 cluster.name: my-application
 node.name: node-1
 path.data: /home/opensearch/data
 path.logs: /home/opensearch/logs
 network.host: 0.0.0.0
 http.port: 8200
-discovery.seed_hosts: ["host_1", "host_2","host_2"]
+discovery.seed_hosts: ["host_1", "host_2","host_3"]
 cluster.initial_master_nodes: ["host_1","host_2","host_3"]
 ```
-### 5.Run OpenSearch
+### 5.Install OpenSearch
 ```
 ./opensearch-tar-install.sh
 ``` 
+### 6.Change the access permissions of *.pem file
+```
+cd config
+sudo chmod 400 *.pem
+```
+### Run OpenSearch
+```
+./bin/opensearch -d
+```
+8
