@@ -22,3 +22,10 @@ wget https://artifacts.opensearch.org/releases/bundle/opensearch/1.0.0/opensearc
 tar -zxf opensearch-1.0.0-linux-x64.tar.gz
 cd opensearch-1.0.0
 ```
+### 3.Set the vm.max_map_count setting
+```
+sudo vi /etc/sysctl.conf
+```
+add this line:
+```
+vm.max_map_count=262144```
