@@ -41,12 +41,10 @@ $ mysql -u root -proot -e 'SHOW DATABASES;'
 ```
 ### 2.b Run docker-compose(opensearch):
 ```
-```
 $ cd /root
 $ git clone https://github.com/grimoirelab-gitee/grimoirelab.git
 $ cd grimoirelab/docker-compose
 $ docker-compose -f docker-compose-opensearch-gitee.yml up -d
-```
 ```
 ### 3. Build source code([reference](https://github.com/chaoss/grimoirelab/tree/master/utils))
 **Build all modules by the latest release of GrimoireLab:**
