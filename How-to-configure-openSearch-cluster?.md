@@ -30,6 +30,7 @@ add this line:
 ```
 vm.max_map_count=262144
 ```
+run the following command to reload the new sysctl configuration:
 ```
 sudo sysctl -p
 ```
