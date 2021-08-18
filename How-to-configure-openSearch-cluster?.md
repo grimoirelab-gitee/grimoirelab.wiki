@@ -36,6 +36,14 @@ sudo sysctl -p
 ```
 ### 4.edit opensearch  configuration file and ensure the following are set:
 ```
+cluster.name: my-application
+node.name: node-1
+path.data: /home/opensearch/data
+path.logs: /home/opensearch/logs
+network.host: 0.0.0.0
+http.port: 8200
+discovery.seed_hosts: ["host_1", "host_2","host_2"]
+cluster.initial_master_nodes: ["host_1","host_2","host_3"]
 ```
 ### 5.Run OpenSearch
 ```
