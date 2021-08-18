@@ -35,7 +35,8 @@ run the following command to reload the new sysctl configuration:
 sudo sysctl -p
 ```
 ### 4.edit opensearch  configuration file and ensure the following are set:
-
+```
+```
 ### 5.Run OpenSearch
 ```
 ./opensearch-tar-install.sh
