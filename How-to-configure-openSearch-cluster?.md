@@ -15,5 +15,10 @@ After the root user line, you will add in your new user with the same format for
 ### 1.Download the tarball from the ([OpenSearch downloads page](https://opensearch.org/downloads.html)).
 ```
 su username
-wget 
+wget https://artifacts.opensearch.org/releases/bundle/opensearch/1.0.0/opensearch-1.0.0-linux-x64.tar.gz
+```
+### 2.Extract the TAR file to a directory
+```
+tar -zxf opensearch-1.0.0-linux-x64.tar.gz
+cd opensearch-1.0.0
 ```
