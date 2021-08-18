@@ -1,6 +1,19 @@
 Following are the steps to configure the OpenSearch cluster.
-0. Add 
+### 0. Create a user for Linux, set password and grant root privileges to the user 
+a. Add the Username
+```
+adduser <username>
+```
+b. Grant Root Privileges to the User
+```
+visudo
+```
+After the root user line, you will add in your new user with the same format for us to grant admin privileges.
+```
+<username> ALL=(ALL:ALL)ALL
+```
 ### 1.Download the tarball from the ([OpenSearch downloads page](https://opensearch.org/downloads.html)).
-'''
-
-'''
+```
+su username
+wget 
+```
