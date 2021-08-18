@@ -62,6 +62,9 @@ sudo chmod 400 *.pem
 ### 8.Perform the same steps on other servers, and check the cluster status as following:
 ```
 https://<host>/_cluster/health?pretty
+```
+Return this:
+```
 {
   "cluster_name" : "my-application",
   "status" : "green",
