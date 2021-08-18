@@ -28,4 +28,14 @@ sudo vi /etc/sysctl.conf
 ```
 add this line:
 ```
-vm.max_map_count=262144```
+vm.max_map_count=262144
+```
+```
+sudo sysctl -p
+```
+### 4.edit opensearch  configuration file and ensure the following are set:
+
+### 5.Run OpenSearch
+```
+./opensearch-tar-install.sh
+``` 
