@@ -19,7 +19,7 @@ By this option, ElasticSearch, Kibiter and MariaDB would be installed by docker-
 * option 1: `sysctl -w vm.max_map_count=262144` that is only valid for current session.
 * option 2: update `vm.max_map_count` setting in `/etc/sysctl.conf`.
 
-### 2.a. Run docker-compose([reference](https://github.com/chaoss/grimoirelab/blob/master/docker-compose/README.md)):
+### 2a. Run docker-compose([reference](https://github.com/chaoss/grimoirelab/blob/master/docker-compose/README.md)):
 
 If you haven't installed docker-compose, it is time to do it before next step(https://docs.docker.com/compose/install/)  
 
@@ -39,7 +39,7 @@ You can check if MariaDB was up by:
 $ docker exec -it docker-compose_mariadb_1 bash
 $ mysql -u root -proot -e 'SHOW DATABASES;'
 ```
-### 2.b Run docker-compose(opensearch):
+### 2b. Run docker-compose(opensearch):
 ```
 $ cd /root
 $ git clone https://github.com/grimoirelab-gitee/grimoirelab.git
