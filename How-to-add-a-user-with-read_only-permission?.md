@@ -8,6 +8,10 @@
 ## 2. Create a role
    
 a. Create a role
+
 b. Set permission: kibana_all_read,
-c. Set Tenant permissions: the tenant created 
-  
+
+c. Set Tenant permissions: the tenant created for the user
+
+## 3. Map the roles to the user.
+
