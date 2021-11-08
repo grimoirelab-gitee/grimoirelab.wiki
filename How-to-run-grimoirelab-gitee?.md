@@ -80,10 +80,10 @@ perceval-gitee      0.1.0     /root/repos/grimoirelab-perceval-gitee
 _(to support backend plugin solution, you can find related discussion [here](https://github.com/chaoss/grimoirelab-elk/issues/835))_
 ```
 $ pip3 uninstall grimoire-elk
-$ cd grimoire-elk
-$ rm -rf grimoireelk
+$ rm -rf /root/repos/grimoire-elk
+$ cd /root/repos
 $ git clone https://github.com/grimoirelab-gitee/grimoirelab-elk.git
-$ cd grimoireelk
+$ cd grimoirelab-elk
 $ python3 setup.py develop
 ```
 You could check if grimoire-elk was intalled seccessfully by `pip3 list`:
