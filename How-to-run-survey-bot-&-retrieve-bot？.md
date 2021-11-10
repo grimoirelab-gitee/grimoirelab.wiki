@@ -16,8 +16,8 @@
      When changes are made， update the version
 4. build and push docker
 
-   `$docker build -t {docker-account}/label-bot:{version} .`
+   `$docker build -t {docker-account}/{survey/retrieve}-bot:{version} .`
 
-   `$docker push {docker-account}/label-bot:{version}`
+   `$docker push {docker-account}/{survey/retrieve}-bot:{version}`
     
    `kubectl apply -f google-k8s`
