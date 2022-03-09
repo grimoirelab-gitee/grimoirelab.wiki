@@ -22,5 +22,5 @@ b. Set permission:
    
    - EXPORT saved object from global to local.
 
-   - Switch to the new tenant, IMPORT to the exported local data to the new tenant.
+   - Switch to the new tenant, IMPORT the exported local data to the new tenant.
 ## 5. Log in with the new user, check it has no permission to edit.
