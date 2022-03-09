@@ -18,3 +18,9 @@ b. Set permission:
   - Tenant permissions: the tenant created for the user
 
 ## 3. Map the roles to the user.
+## 4. Import saved_object from the global dashboard to the new tenant
+   
+   - EXPORT saved object from global to local.
+
+   - Switch to the new tenant, IMPORT to the exported local data to the new tenant.
+## 5. Log in with the new user, check it has no permission to edit.
