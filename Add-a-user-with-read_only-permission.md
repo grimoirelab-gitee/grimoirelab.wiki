@@ -15,7 +15,7 @@ b. Set permission:
 
   - Index permission: index： *; Permission： read
 
-  - Tenant permissions: the tenant created for the user
+  - Tenant permissions: the tenant created for the user; permission: read
 
 ## 3. Map the roles to the user.
 ## 4. Import saved_object from the global dashboard to the new tenant
